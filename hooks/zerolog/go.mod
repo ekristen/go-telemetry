@@ -3,7 +3,7 @@ module github.com/ekristen/go-telemetry/hooks/zerolog/v2
 go 1.26.0
 
 require (
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	go.opentelemetry.io/otel/log v1.48.0
 	go.opentelemetry.io/otel/sdk/log v1.48.0
 )
